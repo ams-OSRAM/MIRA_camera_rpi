@@ -30,13 +30,13 @@ indie Semiconductor offers **open-source reference designs** for Mira image sens
   </tr>
   <tr>
     <td align="center">
-      <img src="https://look.ams-osram.com/transform/2e384aa6-f0bb-469e-bb11-84fa3b1feff5/Mira050-IM001268-1-00" width="200" alt="Mira050 Camera Board" />
+      <img src="https://www.indie.inc/wp-content/uploads/2026/08/Mira050-image-sensor-product-image.jpg" width="200" alt="Mira050 Camera Board" />
     </td>
     <td align="center">
-      <img src="https://look.ams-osram.com/transform/500ef14d-31c2-4142-881d-7061b992c443/Mira220-IM001270-1-00" width="200" alt="Mira220 Camera Board" />
+      <img src="https://www.indie.inc/wp-content/uploads/2026/08/Mira220-Top-Perspective-View.jpg" width="200" alt="Mira220 Camera Board" />
     </td>
     <td align="center">
-      <img src="https://look.ams-osram.com/transform/d6a33393-efd2-48f5-9375-f44636e4a3fe/Mira016-IM001269-1-00" width="200" alt="Mira016 Camera Board" />
+      <img src="https://www.indie.inc/wp-content/uploads/2026/08/Mira016-edited.jpg" width="200" alt="Mira016 Camera Board" />
     </td>
   </tr>
 </table>
@@ -154,7 +154,7 @@ If you prefer to manufacture your own boards:
 For questions, issues, or suggestions:
 
 - 📝 **Open an issue** in the [GitHub issue tracker](https://github.com/ams-OSRAM/ams-Mira-Image-Sensors/issues)
-- 📧 **Contact [indie Semiconductor support](https://ams-osram.com/support)**
+- 📧 **Contact [indie Semiconductor support](https://www.indie.inc/contact/)**
 
 ### Common Issues
 

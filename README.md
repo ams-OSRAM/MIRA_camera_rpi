@@ -33,19 +33,19 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://look.ams-osram.com/transform/2e384aa6-f0bb-469e-bb11-84fa3b1feff5/Mira050-IM001268-1-00" width="200" alt="Mira050 Camera Board" />
+      <img src="https://www.indie.inc/wp-content/uploads/2026/08/Mira050-image-sensor-product-image.jpg" width="200" alt="Mira050 Camera Board" />
       <br>
-      <a href="https://ams-osram.com/products/sensor-solutions/cmos-image-sensors/ams-mira050-cmos-image-sensor">Product Page →</a>
+      <a href="https://www.indie.inc/product/mira050/">Product Page →</a>
     </td>
     <td align="center">
-      <img src="https://look.ams-osram.com/transform/500ef14d-31c2-4142-881d-7061b992c443/Mira220-IM001270-1-00" width="200" alt="Mira220 Camera Board" />
+      <img src="https://www.indie.inc/wp-content/uploads/2026/08/Mira220-Top-Perspective-View.jpg" width="200" alt="Mira220 Camera Board" />
       <br>
-      <a href="https://ams-osram.com/products/sensor-solutions/cmos-image-sensors/ams-mira220">Product Page →</a>
+      <a href="https://www.indie.inc/product/mira220/">Product Page →</a>
     </td>
     <td align="center">
-      <img src="https://look.ams-osram.com/transform/d6a33393-efd2-48f5-9375-f44636e4a3fe/Mira016-IM001269-1-00" width="200" alt="Mira016 Camera Board" />
+      <img src="https://www.indie.inc/wp-content/uploads/2026/08/Mira016-edited.jpg" width="200" alt="Mira016 Camera Board" />
       <br>
-      <a href="https://ams-osram.com/products/sensor-solutions/cmos-image-sensors/ams-mira016-cmos-image-sensor">Product Page →</a>
+      <a href="https://www.indie.inc/product/mira016/">Product Page →</a>
     </td>
   </tr>
 </table>
@@ -64,7 +64,7 @@ The **Mira project** delivers open-source camera boards featuring the Mira famil
 - Tripod and all necessary cables
 - Ready to use out of the box
 
-Contact [indie Semiconductor](https://ams-osram.com/support) for evaluation kit information.
+Contact [indie Semiconductor](https://www.indie.inc/contact/) for evaluation kit information.
 
 ### What is Mira?
 
@@ -139,7 +139,7 @@ Get a ready-to-use evaluation kit from **indie Semiconductor** that includes:
 
 **Perfect for**: First-time users, rapid prototyping, demonstrations, and evaluation
 
-**Contact**: [indie Semiconductor](https://ams-osram.com/support) for evaluation kit availability and pricing
+**Contact**: [indie Semiconductor](https://www.indie.inc/contact/) for evaluation kit availability and pricing
 
 **Option B: Camera Board Only**
 
@@ -268,7 +268,7 @@ See the product pages linked under [Sensor Family](#-sensor-family) for frame ra
 ### Getting Help
 
 - **📝 Issue Tracker**: Report bugs or request features on [GitHub](https://github.com/ams-OSRAM/ams-Mira-Image-Sensors/issues), or in the driver repository for your sensor
-- **📧 Technical Support**: Contact [indie Semiconductor support](https://ams-osram.com/support) for hardware questions
+- **📧 Technical Support**: Contact [indie Semiconductor support](https://www.indie.inc/contact/) for hardware questions
 
 ### Contributing
 
@@ -303,9 +303,9 @@ Contact indie Semiconductor directly through their official channels.
 
 ### Official Links
 
-- [indie Semiconductor Official Website](https://ams-osram.com)
+- [indie Semiconductor Official Website](https://www.indie.inc/)
 - [indie Semiconductor GitHub Organization](https://github.com/ams-OSRAM)
-- [Product Support Portal](https://ams-osram.com/support)
+- [Product Support Portal](https://www.indie.inc/contact/)
 
 ### Related Technologies
 
