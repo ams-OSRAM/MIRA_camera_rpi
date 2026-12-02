@@ -246,7 +246,7 @@ picam2.stop()
 ## Support
 
 For issues specific to Mira sensors, please visit:
-- [ams-OSRAM GitHub Organization](https://github.com/ams-OSRAM)
+- [indie Semiconductor GitHub Organization](https://github.com/ams-OSRAM)
 - The issue tracker of the driver repository for your sensor: [Mira220](https://github.com/ams-OSRAM/mira220_v4l2_driver/issues), [Mira050 / Mira016](https://github.com/ams-OSRAM/mira050_016_v4l2_driver/issues)
 
 ---

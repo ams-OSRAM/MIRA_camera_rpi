@@ -58,13 +58,13 @@ The **Mira project** delivers open-source camera boards featuring the Mira famil
 
 ### Get Started Fast
 
-**Complete evaluation kits** are available from ams OSRAM, including everything you need:
+**Complete evaluation kits** are available from indie Semiconductor, including everything you need:
 - Pre-assembled camera board with lens
 - Raspberry Pi with pre-configured software
 - Tripod and all necessary cables
 - Ready to use out of the box
 
-Contact [ams OSRAM](https://ams-osram.com/support) for evaluation kit information.
+Contact [indie Semiconductor](https://ams-osram.com/support) for evaluation kit information.
 
 ### What is Mira?
 
@@ -129,7 +129,7 @@ Select a Mira camera board based on your resolution requirements:
 
 **Option A: Complete Evaluation Kit** ⭐ *Recommended for Quick Start*
 
-Get a ready-to-use evaluation kit from **ams OSRAM** that includes:
+Get a ready-to-use evaluation kit from **indie Semiconductor** that includes:
 - ✅ Mira camera board
 - ✅ M12 lens pre-installed
 - ✅ Tripod for stable mounting
@@ -139,11 +139,11 @@ Get a ready-to-use evaluation kit from **ams OSRAM** that includes:
 
 **Perfect for**: First-time users, rapid prototyping, demonstrations, and evaluation
 
-**Contact**: [ams OSRAM](https://ams-osram.com/support) for evaluation kit availability and pricing
+**Contact**: [indie Semiconductor](https://ams-osram.com/support) for evaluation kit availability and pricing
 
 **Option B: Camera Board Only**
 
-Purchase individual camera boards from authorized distributors (search for "ams OSRAM Mira"):
+Purchase individual camera boards from authorized distributors (search for "indie Semiconductor Mira"):
 - [Digi-Key](https://www.digikey.com)
 - [Mouser Electronics](https://www.mouser.com)
 - [Farnell](https://www.farnell.com)
@@ -268,7 +268,7 @@ See the product pages linked under [Sensor Family](#-sensor-family) for frame ra
 ### Getting Help
 
 - **📝 Issue Tracker**: Report bugs or request features on [GitHub](https://github.com/ams-OSRAM/ams-Mira-Image-Sensors/issues), or in the driver repository for your sensor
-- **📧 Technical Support**: Contact [ams OSRAM support](https://ams-osram.com/support) for hardware questions
+- **📧 Technical Support**: Contact [indie Semiconductor support](https://ams-osram.com/support) for hardware questions
 
 ### Contributing
 
@@ -287,7 +287,7 @@ For commercial applications requiring:
 - Technical consulting
 - Extended warranty
 
-Contact ams OSRAM directly through their official channels.
+Contact indie Semiconductor directly through their official channels.
 
 ---
 
@@ -303,8 +303,8 @@ Contact ams OSRAM directly through their official channels.
 
 ### Official Links
 
-- [ams OSRAM Official Website](https://ams-osram.com)
-- [ams OSRAM GitHub Organization](https://github.com/ams-OSRAM)
+- [indie Semiconductor Official Website](https://ams-osram.com)
+- [indie Semiconductor GitHub Organization](https://github.com/ams-OSRAM)
 - [Product Support Portal](https://ams-osram.com/support)
 
 ### Related Technologies
@@ -328,7 +328,7 @@ Contact ams OSRAM directly through their official channels.
 
 The Mira project is made possible by:
 
-- **ams OSRAM** - Sensor design and manufacturing
+- **indie Semiconductor** - Sensor design and manufacturing
 - **Raspberry Pi Ltd** - Platform support and community
 - **Open-source community** - Drivers, tools, and contributions
 

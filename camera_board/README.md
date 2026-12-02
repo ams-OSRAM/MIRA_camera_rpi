@@ -6,7 +6,7 @@
 
 ## 🎯 Overview
 
-ams OSRAM offers **open-source reference designs** for Mira image sensors. You can:
+indie Semiconductor offers **open-source reference designs** for Mira image sensors. You can:
 
 - 🏭 **Manufacture your own boards** using the provided design files
 - 🛒 **Purchase ready-made boards** from authorized distributors
@@ -132,7 +132,7 @@ Refer to the [Software Guide](/software/README.md) for driver and libcamera inst
 
 Contact authorized distributors for availability and pricing:
 
-- **Digi-Key**: Search for "ams OSRAM Mira"
+- **Digi-Key**: Search for "indie Semiconductor Mira"
 - **Mouser Electronics**: Search part numbers for specific models
 - **Farnell**: Check regional availability
 - **Rutronik**: Contact for volume pricing
@@ -154,7 +154,7 @@ If you prefer to manufacture your own boards:
 For questions, issues, or suggestions:
 
 - 📝 **Open an issue** in the [GitHub issue tracker](https://github.com/ams-OSRAM/ams-Mira-Image-Sensors/issues)
-- 📧 **Contact [ams OSRAM support](https://ams-osram.com/support)**
+- 📧 **Contact [indie Semiconductor support](https://ams-osram.com/support)**
 
 ### Common Issues
 
@@ -168,7 +168,7 @@ For questions, issues, or suggestions:
 ## 🔗 Related Resources
 
 - [Software Setup Guide](/software/README.md)
-- [ams OSRAM GitHub Organization](https://github.com/ams-OSRAM)
+- [indie Semiconductor GitHub Organization](https://github.com/ams-OSRAM)
 - [Raspberry Pi Camera Documentation](https://www.raspberrypi.com/documentation/accessories/camera.html)
 - [MIPI CSI-2 Specification](https://www.mipi.org/specifications/csi-2)
 
